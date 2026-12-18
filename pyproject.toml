@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "z3c.table"
-version = "4.1"
+version = "4.2.dev0"
 description = "Modular table rendering implementation for Zope3"
 license = "ZPL-2.1"
 classifiers = [
