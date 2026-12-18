@@ -7,7 +7,6 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
-
 [project]
 name = "z3c.table"
 version = "4.1.dev0"
@@ -102,3 +101,8 @@ directory = "parts/htmlcov"
 
 [tool.setuptools.dynamic]
 readme = {file = ["README.rst", "src/z3c/table/README.rst", "src/z3c/table/sort.rst", "src/z3c/table/batch.rst", "src/z3c/table/sequence.rst", "src/z3c/table/column.rst", "src/z3c/table/miscellaneous.rst", "CHANGES.rst"]}
+
+[tool.zest-releaser]
+create-wheel = false
+extra-message = ""
+upload-pypi = false
